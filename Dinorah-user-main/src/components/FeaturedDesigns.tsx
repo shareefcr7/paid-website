@@ -83,7 +83,7 @@ export default function FeaturedDesigns() {
                   <img
                     src={d.image}
                     alt={d.name}
-                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-[1.5s]"
+                    className="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-[1.5s]"
                   />
                   {/* Category pill — bottom of image */}
                   {d.category?.name && (

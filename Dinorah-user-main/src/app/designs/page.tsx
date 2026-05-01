@@ -203,7 +203,7 @@ export default function DesignsPage() {
                     <img
                       src={design.image}
                       alt={design.name}
-                      className="absolute inset-0 w-full h-full object-cover transition-transform duration-[1.5s] group-hover:scale-110"
+                      className="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-[1.5s] group-hover:scale-110"
                     />
                     {/* Category Tag */}
                     <div className="absolute top-6 left-6 z-10">
