@@ -199,20 +199,20 @@ export default function DesignsPage() {
                   className="group bg-white rounded-[40px] overflow-hidden shadow-[0_15px_40px_rgba(0,0,0,0.03)] border border-[#f0d78c]/15 hover:-translate-y-4 hover:shadow-[0_30px_70px_rgba(201,159,43,0.12)] transition-all duration-700 animate-fadeInUp"
                   style={{ animationDelay: `${idx * 150}ms` }}
                 >
-                  <div className="relative aspect-[4/5] overflow-hidden">
+                  <div className="relative w-full pt-[125%] overflow-hidden bg-[#fdf3e7]/30">
                     <img
                       src={design.image}
                       alt={design.name}
-                      className="w-full h-full object-cover transition-transform duration-[1.5s] group-hover:scale-110"
+                      className="absolute inset-0 w-full h-full object-cover transition-transform duration-[1.5s] group-hover:scale-110"
                     />
                     {/* Category Tag */}
-                    <div className="absolute top-6 left-6">
-                       <span className="bg-[#c99f2b] text-white text-[10px] px-4 py-1 rounded-full font-bold uppercase tracking-wide">
+                    <div className="absolute top-6 left-6 z-10">
+                       <span className="bg-[#c99f2b] text-white text-[10px] px-4 py-1.5 rounded-full font-bold uppercase tracking-wide shadow-md">
                         {design.category?.name || "Collection"}
                       </span>
                     </div>
                     {/* Overlay on hover */}
-                    <div className="absolute inset-0 bg-[#2d1810]/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                    <div className="absolute inset-0 bg-[#2d1810]/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-0" />
                   </div>
                   <div className="p-10 text-center bg-white">
                     <h3 className="font-serif font-bold text-[#2d1810] text-[20px] mb-2 group-hover:text-[#c99f2b] transition-colors duration-300">
